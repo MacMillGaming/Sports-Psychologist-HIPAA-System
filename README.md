@@ -1,7 +1,7 @@
 # Prism Sports Psychology System
 **Enterprise Clinical Intelligence & Coaching Command Center for Esports**
 
-Prism AI is a HIPAA-compliant, multi-tenant SaaS platform designed to monitor, evaluate, and support the psychological well-being of competitive esports athletes. It bridges the gap between raw LLM chat interfaces and actionable sports science analytics by deploying a Multi-Agent AI system paired with real-time telemetry.
+Prism AI is a HIPAA-aligned, multi-tenant SaaS platform designed to monitor, evaluate, and support the psychological well-being of competitive esports athletes. It bridges the gap between raw LLM chat interfaces and actionable sports science analytics by deploying a Multi-Agent AI system paired with real-time telemetry.
 
 ## Key Features
 
